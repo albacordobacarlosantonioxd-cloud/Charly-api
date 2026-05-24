@@ -1,0 +1,8 @@
+https://endpoinds-2pdxac5ga-carlos-projectss.vercel.app/api/search/spotify?q=rehabilitado
+https://endpoinds-2pdxac5ga-carlos-projectss.vercel.app/api/download/ig?url=https://www.instagram.com/janextruong/p/C7cVzn2yzXB/
+https://endpoinds-2pdxac5ga-carlos-projectss.vercel.app/api/ytplay?q=me+prometi
+https://endpoinds-2pdxac5ga-carlos-projectss.vercel.app/api/ytplayvid?q=me+prometi
+https://endpoinds-2pdxac5ga-carlos-projectss.vercel.app/api/chatgpt?text=hola+quien+eres
+https://endpoinds-2pdxac5ga-carlos-projectss.vercel.app/api/download/fb?url=https://www.facebook.com/share/v/17G62zi96v/?mibextid=wwXIfr
+https://endpoinds-2pdxac5ga-carlos-projectss.vercel.app/api/tools/wachannel?channel=https://www.whatsapp.com/channel/0029VaOlQAT9sBIIBBUmZu3Q
+https://endpoinds-2pdxac5ga-carlos-projectss.vercel.app/api/tools/igstalk?username=nayeonyny
